@@ -11,6 +11,8 @@ dados/*.parquet
 dados_processados/
 *.parquet
 *.csv
+*.json
+*.joblib
 
 # Artefatos gerados
 modelos/
